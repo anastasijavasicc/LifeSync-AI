@@ -1,0 +1,47 @@
+{
+  "model": "LifeSync Ridge Open Play",
+  "intercept": 66.63508167975674,
+  "numeric": [
+    {
+      "name": "previous_life_sat",
+      "imputer": 70.0,
+      "mean": 66.12981766568403,
+      "scale": 23.89144264003648,
+      "coefficient": 14.745223772297699
+    },
+    {
+      "name": "previous_affective_valence",
+      "imputer": 70.0,
+      "mean": 66.2623648869964,
+      "scale": 22.223213620547163,
+      "coefficient": 5.322420136134608
+    }
+  ],
+  "categorical": [
+    {
+      "name": "previous_sleep_diary_quality",
+      "weights": {
+        "Fair": -0.04133472033910775,
+        "Good": 0.657077755296745,
+        "Poor": -0.6771292097279019,
+        "Very good": 0.8736053145837914,
+        "Very poor": -0.8122191398200382
+      }
+    },
+    {
+      "name": "previous_had_stress",
+      "weights": {
+        "Missing": -1.0080548116323482,
+        "No": -0.7745556079298662,
+        "Yes": 1.7826104195527737
+      }
+    },
+    {
+      "name": "previous_played24hr",
+      "weights": {
+        "No": 0.2460617478357182,
+        "Yes": -0.24606174783571325
+      }
+    }
+  ]
+}

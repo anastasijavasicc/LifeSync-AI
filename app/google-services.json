@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "504941077196",
+    "project_id": "lifesync-ai-ec44a",
+    "storage_bucket": "lifesync-ai-ec44a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504941077196:android:d1e6227bfbd25ea467d869",
+        "android_client_info": {
+          "package_name": "com.lifesync.ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwC7OXblABqlvtcMncMWmqpDL9H_vzSXc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
